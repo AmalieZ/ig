@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="MessDetector">
+    <phpmd_settings>
+      <phpmd_by_interpreter asDefaultInterpreter="true" interpreter_id="37612603-336e-40d3-ab60-d243960b85c5" timeout="30000" />
+    </phpmd_settings>
+  </component>
+  <component name="MessDetectorOptionsConfiguration">
+    <option name="transferred" value="true" />
+  </component>
+  <component name="PHPCSFixerOptionsConfiguration">
+    <option name="transferred" value="true" />
+  </component>
+  <component name="PHPCodeSnifferOptionsConfiguration">
+    <option name="highlightLevel" value="WARNING" />
+    <option name="transferred" value="true" />
+  </component>
+  <component name="PhpCodeSniffer">
+    <phpcs_settings>
+      <phpcs_by_interpreter asDefaultInterpreter="true" interpreter_id="37612603-336e-40d3-ab60-d243960b85c5" timeout="30000" />
+    </phpcs_settings>
+  </component>
+  <component name="PhpProjectSharedConfiguration" php_language_level="8.2" />
+  <component name="PhpRuntimeConfiguration">
+    <extensions>
+      <extension name="PDO" enabled="false" />
+      <extension name="apache" enabled="false" />
+      <extension name="bcmath" enabled="false" />
+      <extension name="calendar" enabled="false" />
+      <extension name="ctype" enabled="false" />
+      <extension name="dba" enabled="false" />
+      <extension name="exif" enabled="false" />
+      <extension name="fileinfo" enabled="false" />
+      <extension name="ftp" enabled="false" />
+      <extension name="gd" enabled="false" />
+      <extension name="iconv" enabled="false" />
+      <extension name="intl" enabled="false" />
+      <extension name="json" enabled="false" />
+      <extension name="mbstring" enabled="false" />
+      <extension name="pcntl" enabled="false" />
+      <extension name="posix" enabled="false" />
+      <extension name="shmop" enabled="false" />
+      <extension name="sockets" enabled="false" />
+      <extension name="sqlite3" enabled="false" />
+      <extension name="sysvmsg" enabled="false" />
+      <extension name="sysvsem" enabled="false" />
+      <extension name="sysvshm" enabled="false" />
+      <extension name="xmlrpc" enabled="false" />
+      <extension name="zlib" enabled="false" />
+    </extensions>
+  </component>
+  <component name="PhpStan">
+    <PhpStan_settings>
+      <phpstan_by_interpreter asDefaultInterpreter="true" interpreter_id="37612603-336e-40d3-ab60-d243960b85c5" timeout="60000" />
+    </PhpStan_settings>
+  </component>
+  <component name="PhpStanOptionsConfiguration">
+    <option name="transferred" value="true" />
+  </component>
+  <component name="Psalm">
+    <Psalm_settings>
+      <psalm_fixer_by_interpreter asDefaultInterpreter="true" interpreter_id="37612603-336e-40d3-ab60-d243960b85c5" timeout="60000" />
+    </Psalm_settings>
+  </component>
+  <component name="PsalmOptionsConfiguration">
+    <option name="transferred" value="true" />
+  </component>
+</project>
